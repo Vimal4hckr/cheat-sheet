@@ -10,7 +10,7 @@
 > byte : Small numbers (-128 to 127)
 
 
---->Operators
+---> Operators
  + : Addition
  - : Subtraction
  * : Multiplication
@@ -26,7 +26,7 @@
  = >= : Greater than or equal to
 
 
- Conditional Statements
+---> Conditional Statements
  if : Execute code if a condition is true
  else : Execute code if the condition is false
  else if : Execute code if another condition is true
@@ -34,14 +34,14 @@
  case : Define a case in a switch statement
 
 
- Loops
+---> Loops
  for : Execute code a fixed number of times
  while : Execute code while a condition is true
  do while : Execute code at least once, then while a condition is true
  break : Exit a loop
 
 
-  Arrays
+ ---> Arrays
  int[] myArray = new int[5]; : Declare an integer array
  String[] myArray = {"Apple", "Banana", "Orange"}; : Declare a string array
  myArray.length : Get the length of an array
@@ -49,7 +49,7 @@
  myArray[0] = 10; : Set the first element of an array
 
 
-  Classes and Objects
+ ---> Classes and Objects
  public class MyClass {} : Declare a class
  public class MyClass extends MyParentClass {} : Inherit from a parent class
  public static void main(String[] args) {} : Declare a main method
@@ -67,7 +67,7 @@
 
 
 
- Inheritance and Polymorphism
+---> Inheritance and Polymorphism
  public class MyChildClass extends MyParentClass {} : Inherit from a parent class
  super(); : Call a parent constructor
  @Override : Override a method from a parent class
@@ -77,7 +77,7 @@
 
 
 
-  Interfaces
+ ---> Interfaces
  public interface MyInterface {}                                              : Declare an interface
  public class MyImplementation implements MyInterface {}                      : Implement an interface
  public class MyImplementation extends MyParentClass implements MyInterface {}: Implement an interface and inherit from a parent class
@@ -85,7 +85,7 @@
 
 
 
- Exception Handling
+---> Exception Handling
  try {} : Try block
  catch (Exception e) {} : Catch block
  finally {} : Finally block
@@ -94,13 +94,13 @@
 
 
 
- Generics
+---> Generics
  ArrayList<String> myArrayList = new ArrayList<String>(); : Declare a generic ArrayList
  public <T> T myMethod(T argument) {} : Declare a generic method
  public <T extends MyInterface> T myMethod(T argument) {} : Declare a bounded generic method
 
 
-  Streams
+  --->Streams
  List<String> myList = Arrays.asList("Apple", "Banana", "Orange"); : Create a list
  .stream() : Create a stream
  .filter(s -> s.startsWith("A")) : Filter elements
@@ -111,7 +111,7 @@
 
 
 
- File Input and Output
+---> File Input and Output
  import java.io.File;
  import java.io.FileWriter;
  import java.io.FileReader;
@@ -128,7 +128,7 @@
 
 
 
-  Threads and Concurrency
+ ---> Threads and Concurrency
  import java.util.concurrent.ExecutorService;
  import java.util.concurrent.Executors;
  Runnable task = () -> { // Code to execute in the thread }; : Create a
@@ -142,7 +142,7 @@ executor
 
 
 
-  Networking
+ ---> Networking
  import java.net.Socket;
  import java.io.PrintWriter;
  import java.io.BufferedReader;
@@ -156,7 +156,7 @@ executor
 
 
 
- Collections
+---> Collections
  import java.util.List;
  import java.util.ArrayList;
  import java.util.Map;
@@ -181,7 +181,7 @@ executor
 
 
 
-  Regular Expressions
+ ---> Regular Expressions
  import java.util.regex.Matcher;
  import java.util.regex.Pattern;
  String regex = "pattern"; : Define a regular expression
@@ -195,7 +195,7 @@ executor
 
 
 
-  Serialization and Deserialization
+--->  Serialization and Deserialization
  import java.io.Serializable;
  import java.io.ObjectOutputStream;
  import java.io.ObjectInputStream;
@@ -206,7 +206,7 @@ executor
  class MyObject implements Serializable {} : Implement the Serializable interface
 
 
-  Advanced Concepts
+ ---> Advanced Concepts
  import java.lang.reflect.Method;
  import java.lang.annotation.Annotation;
  import java.util.concurrent.Callable;
@@ -220,7 +220,7 @@ executor
 
 
 
-Frameworks and Libraries
+ ---> Frameworks and Libraries
  Spring : A popular framework for building web applications and services
  Hibernate : A library for working with relational databases in Java
  Jackson : A library for working with JSON in Java
@@ -230,3 +230,47 @@ Frameworks and Libraries
  JPA : The Java Persistence API for working with databases in Java
  Apache POI : A library for working with Microsoft Office documents in Java
  Apache Tomcat : A popular web server and servlet container for Java web applications
+
+
+
+--->  Design Patterns
+ Adapter : Adapting an interface to work with a different interface
+ Bridge : Separating an abstraction from its implementation
+ Composite : Treating a group of objects as a single object
+ Facade : Providing a simplified interface to a complex system
+ Flyweight : Sharing objects to reduce memory usage
+ Proxy : Providing a placeholder for another object
+ Chain of Responsibility : Passing a request through a chain of objects until it is handled
+ Command : Encapsulating a request as an object
+ Interpreter : Defining a language and interpreting expressions in that language
+ Iterator : Providing a way to traverse a collection of objects
+ Mediator : Encapsulating communication between objects
+ Memento : Capturing and restoring an object's internal state
+ Observer : Notifying objects of changes in a subject
+ State : Allowing an object to change its behavior based on its state
+ Strategy : Defining a family of algorithms and selecting one at runtime
+ Template Method : Defining a common structure for a task
+ Visitor : Separating an algorithm from the objects it operates on
+ Decorator : Adding functionality to an object dynamically
+
+
+
+---> Best Practices
+ Use meaningful variable names
+ Use comments to explain code
+ Use appropriate data types for variables
+ Avoid magic numbers in code
+ Use try-with-resources for input/output streams
+ Use generics to make code more flexible
+ Use interfaces to define behavior
+ Use access modifiers to control access to variables and methods
+ Use exception handling to handle errors
+ Use the factory method pattern to create objects
+ Use the builder pattern to create complex objects
+ Use the observer pattern to notify objects of changes
+ Use the iterator pattern to traverse collections
+ Use the singleton pattern to ensure only one instance of a class is created
+ Use the decorator pattern to add functionality to an object
+ Use the strategy pattern to define different algorithms for a task
+ Use the template method pattern to define a common structure for a task
+ Use the command pattern to encapsulate a request as an object
